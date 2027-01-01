@@ -19,7 +19,8 @@ is locked read-only.
 | Where this copy came from | [PROVENANCE.md](PROVENANCE.md) |
 
 ## Known gaps
-None known.
+- 10 documents the bills only link to (veto messages, on 10 bills) aren't saved, so their text isn't here. The links are in each bill's `metadata.json` (`documents`).
+- The 1,583 PDFs the roll calls were read from are linked (each vote's `sources`), not saved.
 
 ## Layout
 `country:us/state:ms/sessions/2026/bills/{bill id}/`
